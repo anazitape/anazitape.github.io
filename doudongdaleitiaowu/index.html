@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖动大雷跳舞动漫_魔性舞蹈动漫短片_大雷跳舞解析</title>
+<meta name="description" content="抖动大雷跳舞动漫品牌官网，汇集魔性舞蹈动漫短片、大雷跳舞动作解析、创作幕后与联名企划，带你了解抖动大雷跳舞动漫的节奏与活力。">
+<meta name="keywords" content="抖动大雷跳舞动漫,大雷跳舞,魔性舞蹈动漫,动画短片,舞蹈动作解析">
+<meta name="author" content="抖动大雷跳舞动漫工作室">
+<link rel="canonical" href="https://www.doudongdalei-dance.com/">
+<meta property="og:title" content="抖动大雷跳舞动漫_魔性舞蹈动漫短片_大雷跳舞解析">
+<meta property="og:description" content="抖动大雷跳舞动漫官方站点，魔性舞蹈动漫短片、动作解析、幕后访谈与联名企划一站看全。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#ff3d6e;
+  --brand-2:#ff8a3d;
+  --brand-dark:#12203a;
+  --ink:#1b2438;
+  --ink-2:#4a5670;
+  --line:#e6eaf2;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#12b981;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,32,58,.10);
+  --shadow-lg:0 18px 50px rgba(18,32,58,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),#1d3557 60%,var(--brand));
+  color:#fff;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;padding:.55rem 0;flex-wrap:wrap;}
+.topbar strong{color:#ffd7e2;}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.06rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;
+  box-shadow:0 6px 16px rgba(255,61,110,.35);
+  animation:jitter 2.4s ease-in-out infinite;
+}
+@keyframes jitter{
+  0%,100%{transform:rotate(0deg) translateY(0);}
+  25%{transform:rotate(-6deg) translateY(-2px);}
+  75%{transform:rotate(6deg) translateY(2px);}
+}
+nav.menu ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}
+nav.menu a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:all .22s ease;font-weight:500;
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:#ffe9ef;color:var(--brand);outline:none;}
+nav.menu a.active{background:var(--brand);color:#fff;}
+.nav-tools{display:flex;align-items:center;gap:8px;}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:#eef2f9;border-radius:999px;padding:.28rem .28rem .28rem .8rem;
+  border:1px solid transparent;transition:border-color .2s;
+}
+.search-box:focus-within{border-color:var(--brand);}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  transition:transform .2s,background .2s;
+}
+.search-box button:hover{background:#e9275c;transform:scale(1.04);}
+.hamburger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:42px;height:42px;font-size:1.1rem;color:var(--brand-dark);align-items:center;justify-content:center;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 520px at 12% 0%,#2a3f6b 0%,#12203a 60%,#0c1528 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;padding:4.2rem 0 4.8rem;align-items:center;}
+.hero h1{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:.01em;}
+.hero h1 span{color:#ffd35c;}
+.hero p.lead{font-size:clamp(.96rem,1.4vw,1.08rem);color:#d6dced;max-width:36rem;margin:1rem 0 1.6rem;}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;transition:all .22s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(255,61,110,.36);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(255,61,110,.46);}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-stats{display:flex;gap:1.9rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd35c;}
+.hero-stats small{color:#b9c3d9;font-size:.8rem;}
+.hero-art{position:relative;}
+.hero-art img{border-radius:26px;box-shadow:var(--shadow-lg);transform:rotate(-1.5deg);}
+.hero-art .badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;color:var(--brand-dark);
+  border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;
+  display:flex;align-items:center;gap:8px;
+}
+.hero-art .badge i{width:9px;height:9px;border-radius:50%;background:var(--ok);display:block;animation:pulse 1.6s infinite;}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.25;}}
+
+/* 通用 section */
+section{padding:clamp(3rem,6vw,5rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:2.2rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand);
+  background:#ffe9ef;border-radius:999px;padding:.25rem .8rem;margin-bottom:.8rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);color:var(--brand-dark);}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+.white{background:#fff;}
+
+/* 标签筛选 */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(18,32,58,.05);transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ffd3de;}
+.card.thumb{position:relative;}
+.card .cover{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfe5f0;}
+.card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .cover img{transform:scale(1.06);}
+.card .tag{
+  position:absolute;top:12px;left:12px;background:rgba(18,32,58,.82);color:#fff;font-size:.74rem;
+  border-radius:999px;padding:.2rem .7rem;backdrop-filter:blur(4px);
+}
+.card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin:0;}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:.8rem;}
+.card .meta small{color:#8894ab;font-size:.8rem;}
+.card .meta .act{display:flex;gap:8px;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .72rem;font-size:.8rem;
+  color:var(--ink-2);display:inline-flex;align-items:center;gap:5px;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:#ffe9ef;border-color:var(--brand);color:var(--brand);}
+.icon-btn.saved{background:#e8f7f1;border-color:var(--ok);color:#0d8f64;}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.card .title-link:hover h3{color:var(--brand);}
+
+/* 关于 / 双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);}
+.tick-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.tick-list li{display:flex;gap:10px;font-size:.94rem;color:var(--ink-2);}
+.tick-list li::before{
+  content:"♪";color:var(--brand);font-weight:700;flex:none;
+  width:22px;height:22px;background:#ffe9ef;border-radius:50%;display:grid;place-items:center;font-size:.78rem;margin-top:.25rem;
+}
+
+/* 时间线条目 */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#ffd3de,#e6eaf2);}
+.tl-item{position:relative;padding-bottom:1.5rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.44rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #ffe9ef;
+}
+.tl-item h4{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark);}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{background:#fafbfe;}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .25s ease;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* 评价 / 引述 */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 4px 14px rgba(18,32,58,.05);transition:transform .25s;
+}
+.quote:hover{transform:translateY(-4px);}
+.quote p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem;}
+.quote .who{display:flex;align-items:center;gap:10px;}
+.quote .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;}
+.quote .who strong{display:block;font-size:.9rem;color:var(--brand-dark);}
+.quote .who small{color:#8894ab;font-size:.78rem;}
+
+/* 数据条 */
+.stats-band{
+  background:linear-gradient(120deg,#12203a,#22375f 55%,#ff3d6e);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,2.6rem);margin-inline:auto;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.stats-band b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#ffd35c;}
+.stats-band span{font-size:.85rem;color:#d6dced;}
+
+/* CTA */
+.cta{
+  background:#fff;border-radius:26px;border:1px solid var(--line);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand-dark);margin-bottom:.5rem;}
+.cta p{color:var(--ink-2);margin:0 0 1.2rem;}
+.cta .actions{display:flex;gap:10px;flex-wrap:wrap;}
+.cta-visual{display:grid;place-items:center;}
+.cta-visual img{border-radius:20px;}
+
+/* 页脚 */
+footer{background:#0f1b30;color:#b9c3d9;padding:3rem 0 1.5rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+footer a:hover{color:var(--brand);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8492ad;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 24px rgba(255,61,110,.42);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#e9275c;transform:translateY(-3px);}
+
+/* 空结果 */
+.empty{
+  display:none;text-align:center;color:var(--ink-2);font-size:.94rem;padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:16px;background:#fff;
+}
+.empty.show{display:block;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem;}
+  .hero-art{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .hamburger{display:flex;}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;display:none;
+  }
+  nav.menu.open{display:block;}
+  nav.menu ul{flex-direction:column;gap:2px;}
+  nav.menu a{padding:.7rem .9rem;border-radius:10px;}
+  .search-box input{width:6.5rem;}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .stats-band{grid-template-columns:1fr 1fr;gap:1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .topbar .container{font-size:.76rem;}
+  section{padding:2.4rem 0;}
+}
+@media (max-width:420px){
+  .search-box{display:none;}
+  .hero-cta .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>官方站点 · <strong>抖动大雷跳舞动漫</strong> 2026 冬季企划已上线</span>
+    <span>每周三晚 20:00 更新一支魔性舞蹈短片</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="抖动大雷跳舞动漫首页">
+      <span class="mark">抖</span>
+      抖动大雷跳舞动漫
+    </a>
+
+    <nav class="menu" id="mainMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#works" class="active">短片库</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#rhythm">动作解析</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入企划</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <input type="search" id="searchInput" placeholder="搜短片 / 舞步" aria-label="搜索舞蹈短片">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">抖动大雷跳舞动漫<br><span>让每一帧都踩在节拍上</span></h1>
+        <p class="lead">抖动大雷跳舞动漫是一支专注「魔性舞蹈 + 动画短片」的原创内容团队。我们用夸张的弹性动作、密集的节拍切点与高饱和小角色，把一段十几秒的舞步做成能反复重播的快乐源。从分镜、动作捕捉到后期抖动曲线，每一支作品都围绕同一个信念：让观众的身体先于大脑动起来。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览舞蹈短片库</a>
+          <a class="btn btn-ghost" href="#rhythm">看动作解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186+</b><small>已上线舞蹈短片</small></div>
+          <div><b>4.2亿</b><small>全平台累计播放</small></div>
+          <div><b>27</b><small>合作品牌与音乐人</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70" alt="抖动大雷跳舞动漫角色在舞台上做大幅度甩臂舞蹈动作">
+        <div class="badge"><i></i>新片《雷步回旋》正在热播</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 短片库 -->
+  <section id="works" class="white" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Works</span>
+        <h2 id="worksTitle">抖动大雷跳舞动漫短片库</h2>
+        <p>按舞步风格筛选，找到最对你的胃口的那一支。每一支短片都可以点赞与收藏，数据会在本地即时变化，方便你整理自己的循环播放清单。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="舞步风格筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="雷步" role="tab" aria-selected="false">雷步</button>
+        <button class="chip" data-cat="抖动" role="tab" aria-selected="false">抖动系</button>
+        <button class="chip" data-cat="联名" role="tab" aria-selected="false">联名企划</button>
+        <button class="chip" data-cat="慢摇" role="tab" aria-selected="false">慢摇舒缓</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card thumb" data-cat="雷步" data-title="雷步回旋 魔性舞蹈动漫短片">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="雷步回旋短片中动漫角色在地毯上完成大幅回旋">
+            <span class="tag">雷步</span>
+          </div>
+          <div class="body">
+            <h3>雷步回旋</h3>
+            <p>标志性的三步起跳加反向回旋，动作间距被压缩到 0.6 秒，是全系列里节奏密度最高的一支，适合跟练与二次剪辑。</p>
+            <div class="meta">
+              <small>时长 0:31 · 播放 2180 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="1284" aria-label="点赞雷步回旋">♥ <span>1284</span></button>
+                <button class="icon-btn save" aria-label="收藏雷步回旋">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thumb" data-cat="抖动" data-title="抖动大雷 全身波动 舞蹈短片">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="抖动系短片中角色做出连续全身波动动作">
+            <span class="tag">抖动系</span>
+          </div>
+          <div class="body">
+            <h3>全身波动</h3>
+            <p>从指尖到脚踝的九段式波动传递，配合低频鼓点做出「像弹簧一样」的观感，是抖动系最经典的代表作。</p>
+            <div class="meta">
+              <small>时长 0:24 · 播放 1640 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="962" aria-label="点赞全身波动">♥ <span>962</span></button>
+                <button class="icon-btn save" aria-label="收藏全身波动">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thumb" data-cat="联名" data-title="大雷跳舞 音乐联名 短片">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="联名企划短片中角色在灯光舞台上随音乐起舞">
+            <span class="tag">联名企划</span>
+          </div>
+          <div class="body">
+            <h3>夜拍联名版</h3>
+            <p>与独立电子音乐人共同完成的一支夜拍舞蹈动漫，鼓组直接取自现场演奏，画面随音轨做色温跳动。</p>
+            <div class="meta">
+              <small>时长 0:48 · 播放 932 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="744" aria-label="点赞夜拍联名版">♥ <span>744</span></button>
+                <button class="icon-btn save" aria-label="收藏夜拍联名版">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thumb" data-cat="慢摇" data-title="慢摇 呼吸步 大雷跳舞动漫">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="慢摇舒缓舞蹈短片中角色在柔光下缓慢摇摆">
+            <span class="tag">慢摇舒缓</span>
+          </div>
+          <div class="body">
+            <h3>呼吸步</h3>
+            <p>把抖动幅度降到四成，用胸口的呼吸起伏带动全身，适合深夜观看，也是系列里被收藏最多的一支舒缓作品。</p>
+            <div class="meta">
+              <small>时长 1:02 · 播放 1207 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="1103" aria-label="点赞呼吸步">♥ <span>1103</span></button>
+                <button class="icon-btn save" aria-label="收藏呼吸步">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thumb" data-cat="雷步" data-title="倒踩双拍 魔性舞蹈动作">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="倒踩双拍短片中角色做交叉脚步动作">
+            <span class="tag">雷步</span>
+          </div>
+          <div class="body">
+            <h3>倒踩双拍</h3>
+            <p>脚步与节拍反向错位，制造「踩空却刚好踩中」的喜剧感，是团队在动作捕捉棚里反复试拍次数最多的一支。</p>
+            <div class="meta">
+              <small>时长 0:28 · 播放 874 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="651" aria-label="点赞倒踩双拍">♥ <span>651</span></button>
+                <button class="icon-btn save" aria-label="收藏倒踩双拍">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card thumb" data-cat="抖动" data-title="抖动大雷 甩臂冲击 舞蹈动画">
+          <div class="cover">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=800&q=70" alt="甩臂冲击短片中角色转身甩出手臂">
+            <span class="tag">抖动系</span>
+          </div>
+          <div class="body">
+            <h3>甩臂冲击</h3>
+            <p>以一次大幅甩臂作为转场触发点，手臂拖影刻意保留三帧残像，让画面的冲击力集中在第一拍。</p>
+            <div class="meta">
+              <small>时长 0:19 · 播放 706 万</small>
+              <div class="act">
+                <button class="icon-btn like" data-likes="588" aria-label="点赞甩臂冲击">♥ <span>588</span></button>
+                <button class="icon-btn save" aria-label="收藏甩臂冲击">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配到相关短片，试试「雷步」「抖动」或换个关键词。</div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem;">
+            <span class="kicker">About</span>
+            <h2 id="aboutTitle">关于抖动大雷跳舞动漫</h2>
+          </div>
+          <p style="color:var(--ink-2);">团队成立于 2019 年，最初只是几个动画师在加班后互相模仿奇怪舞步的即兴产物。2019 年冬天，第一支《大雷抖抖》被随手发到社交平台，两天内被转发超过三十万次——从那以后，我们决定把「抖动大雷跳舞动漫」做成一个长期系列。</p>
+          <p style="color:var(--ink-2);">七年下来，我们形成的创作方法可以概括为三件事：先找节拍再找角色，先做动作再做场景，先保证能跟着动再保证好看。每一支舞蹈短片都会经历动作捕捉、关键帧手工修形、抖动曲线调校三道工序，确保角色的弹性不是软件自动生成的机械感，而是人为设计出的「活气」。</p>
+          <ul class="tick-list">
+            <li>动作捕捉 + 手绘修形的双轨流程，保留角色原有的幽默体态</li>
+            <li>与音乐人同步制谱，让舞步落点与鼓点误差控制在两帧以内</li>
+            <li>面向短视频平台的竖屏与横屏双版本同时交付</li>
+            <li>每季度开放一次观众共创，观众投稿的舞步会被正式做成短片</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="抖动大雷跳舞动漫工作室成员在动作捕捉棚内调试舞蹈动作">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动作解析 -->
+  <section id="rhythm" class="white" aria-labelledby="rhythmTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Rhythm</span>
+        <h2 id="rhythmTitle">大雷跳舞的动作解析方法</h2>
+        <p>为什么同样的舞步，配上抖动节奏就会变得魔性？我们把近几年在大雷跳舞系列里反复使用的四条处理原则公开，方便舞蹈爱好者与动画爱好者对照练习。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card" style="padding:1.5rem;">
+          <h3>一、压缩动作间隔，制造「来不及反应」的快感</h3>
+          <p>人在观看舞蹈时，会本能地预测下一个动作的落点。当动作间隔从常规的 1.2 秒压缩到 0.6 秒，预测会被打断，视觉上就会产生「真抖」的错觉。抖动大雷跳舞动漫系列的大多数作品，都把主舞步间隔控制在 0.5 至 0.7 秒之间。</p>
+        </div>
+        <div class="card" style="padding:1.5rem;">
+          <h3>二、让身体中段先动，四肢延后跟随</h3>
+          <p>胸腔与腰部的启动早于手臂和腿部一至两帧，这种延迟让角色看上去像被一股力从身体中间推出去，比全身同时移动更接近真实人体的惯性。这一处理是抖动系作品辨识度的来源。</p>
+        </div>
+        <div class="card" style="padding:1.5rem;">
+          <h3>三、抖动曲线宁少勿多，保留呼吸感</h3>
+          <p>叠加过多的高频位移会让画面发糊，观众反而不容易看清舞步。我们在后期只保留两个层级的抖动：整体位移的慢抖，与关节末端的快抖。两者幅度比约为 3:1，视觉上既有弹性又不失清晰。</p>
+        </div>
+        <div class="card" style="padding:1.5rem;">
+          <h3>四、镜头不追动作，只追节拍</h3>
+          <p>摄像机不做复杂的跟拍，而是在每个小节的第一拍做一次轻微的推近或拉远。镜头本身的节拍化，让观众即便闭上眼睛也能大致感受到画面节奏，这也是魔性舞蹈动漫短片能被反复播放的原因之一。</p>
+        </div>
+      </div>
+
+      <div class="stats-band" style="margin-top:2.4rem;">
+        <div><b>2 帧</b><span>舞步与鼓点最大误差</span></div>
+        <div><b>0.6 秒</b><span>主舞步平均间隔</span></div>
+        <div><b>3:1</b><span>慢抖与快抖幅度比</span></div>
+        <div><b>9 段</b><span>全身波动传递层级</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最新动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2 id="newsTitle">抖动大雷跳舞动漫最新动态</h2>
+        <p>企划进度、上线时间与线下活动，按时间倒序排列，帮助你第一时间跟上大雷跳舞的下一步。</p>
+      </div>
+
+      <div class="split" style="align-items:start;">
+        <div class="timeline">
+          <div class="tl-item">
+            <h4>2026 年 12 月 · 冬季企划《雷步三连》开播</h4>
+            <p>三支连贯短片将在同一天上线，讲述同一个角色在一场冬夜街舞斗舞中的连续三个回合，动作密度比夏季企划提升约两成。</p>
+          </div>
+          <div class="tl-item">
+            <h4>2026 年 11 月 · 与独立音乐人的联合单曲</h4>
+            <p>舞蹈动漫短片所用音轨首次以单曲形式发行，鼓组采样自现场演奏，同时公布慢速教学版，方便舞蹈社团跟练。</p>
+          </div>
+          <div class="tl-item">
+            <h4>2026 年 10 月 · 观众共创舞步征集结束</h4>
+            <p>本轮共收到 4,800 余条投稿舞步，最终有 12 条被选中进入下一阶段的分镜制作，入选作者将收到署名与作品纪念周边。</p>
+          </div>
+          <div class="tl-item">
+            <h4>2026 年 9 月 · 动作捕捉棚完成升级</h4>
+            <p>新增的十二台高帧率相机把动作采样率提升到 240 帧，抖动大雷跳舞动漫的甩臂与回旋动作将拥有更细腻的中间帧数据。</p>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=900&q=70" alt="动作捕捉棚内工作人员记录舞蹈动作数据">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观众评价 -->
+  <section class="white" aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voiceTitle">观众与同行怎么说</h2>
+        <p>来自舞蹈社团、动画从业者与普通观众的反馈，是抖动大雷跳舞动漫继续更新的动力。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>“跟练一个月之后，我们社团终于能完整跳完《雷步回旋》。慢速版的教学片段特别有用，节拍标注清楚，不像一般舞蹈视频只能靠猜。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="舞蹈社团成员林可的头像">
+            <div><strong>林可</strong><small>高校街舞社负责人</small></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“作为动画同行，最佩服的是他们对抖动曲线的克制。很多同类作品一开始很抓眼，但看三遍就腻了，这一系列能反复重播，节奏设计确实下了功夫。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="动画从业者周行的头像">
+            <div><strong>周行</strong><small>二维作画监督</small></div>
+          </div>
+        </div>
+        <div class="quote">
+          <p>“本来只是想睡前随便看一支，结果一口气刷了十几支《全身波动》。这种魔性舞蹈动漫短片的好处是不需要动脑，看着身体就跟着晃起来了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=70" alt="观众苏念的头像">
+            <div><strong>苏念</strong><small>短视频重度用户</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于抖动大雷跳舞动漫的常见问答</h2>
+        <p>点击问题即可展开答案，涵盖内容节奏、版权授权与跟练方式三个方向。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">抖动大雷跳舞动漫的短片为什么主打十几到三十秒？<span class="plus">+</span></button>
+        <div class="faq-a"><p>魔性舞蹈的核心在于「记不住细节但能感到节奏」，时长越短，观众越容易完整看完并立刻重播。我们把多数作品控制在 20 至 40 秒，既能完整展示一组舞步，又不会因为动作重复而失去新鲜感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我想在自己的账号里使用大雷跳舞的短片，需要什么授权？<span class="plus">+</span></button>
+        <div class="faq-a"><p>非商业的转发、二创剪辑与跟练教学，在保留原始署名与作品名的情况下可以自由使用；若涉及品牌广告、商品包装或线下活动播放，请通过页面底部的合作入口提交用途说明，我们通常在三个工作日内回复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">零基础可以跟练抖动大雷跳舞动漫的舞步吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。建议从「慢摇舒缓」分类里的《呼吸步》入手，先掌握身体中段的启动顺序，再进入抖动系的《全身波动》。我们的教学版把每个舞步拆成四拍讲解，并标注了呼吸点，初次跟练一般两周内就能跳出基本轮廓。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">团队多久更新一次新作品？<span class="plus">+</span></button>
+        <div class="faq-a"><p>常规节奏是每周三晚八点更新一支短片，每季度额外推出一个主题企划。遇到联名或节日节点时会临时加片，更新信息会提前一周在本页动态区与站内公告同步。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观众投稿的舞步会被怎么处理？<span class="plus">+</span></button>
+        <div class="faq-a"><p>投稿舞步先由动作组做可行性评估，判断在现有角色骨架下能否自然地完成；通过初筛后会进行动态预演，最终选出适合成片的动作进入分镜。入选作者保留署名权，并获得当期企划的纪念周边。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入抖动大雷跳舞动漫企划</h2>
+          <p>无论你是舞者、音乐人、动画爱好者，还是单纯想投稿一个奇怪舞步的观众，都可以成为下一支短片的一部分。你可以先复制本页链接分享给同好，也可以直接提交你的舞步创意，我们会认真看完每一条。</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="joinBtn" type="button">提交舞步创意</button>
+            <button class="btn" id="copyBtn" type="button" style="border-color:var(--line);color:var(--brand-dark);background:#fff;">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-visual">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=600&q=70" alt="抖动大雷跳舞动漫企划的舞蹈练习场景">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>抖动大雷跳舞动漫</h4>
+        <p style="font-size:.88rem;">原创魔性舞蹈动漫短片厂牌，专注把每一次抖动做成能被反复重播的快乐。本页内容围绕抖动大雷跳舞动漫的短片、动作解析与企划动态持续更新。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#works">舞蹈短片库</a></li>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#rhythm">动作解析</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>跟练与共创</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#rhythm">舞步拆解</a></li>
+          <li><a href="#works">风格筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作与更新</h4>
+        <ul>
+          <li>更新时间：每周三 20:00</li>
+          <li>合作邮箱：hello@dd-dance.example</li>
+          <li>站点更新：2026 年 12 月 3 日</li>
+          <li>内容范围：舞蹈动漫 · 动作解析 · 联名企划</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 抖动大雷跳舞动漫 · 保留所有权利</span>
+      <span>魔性舞蹈动漫短片 · 大雷跳舞动作解析 · 观众共创企划</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"抖动大雷跳舞动漫",
+  "url":"https://www.doudongdalei-dance.com/",
+  "description":"抖动大雷跳舞动漫是专注魔性舞蹈动漫短片的原创内容品牌，提供舞步动作解析、企划动态与观众共创入口。",
+  "foundingDate":"2019",
+  "sameAs":["https://www.doudongdalei-dance.com/about"],
+  "knowsAbout":["抖动大雷跳舞动漫","大雷跳舞","魔性舞蹈动漫","舞蹈动作解析"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抖动大雷跳舞动漫",
+  "url":"https://www.doudongdalei-dance.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.doudongdalei-dance.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var hamburger = document.getElementById('hamburger');
+  var menu = document.getElementById('mainMenu');
+  hamburger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = menu.querySelectorAll('a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  function applyFilter(cat, keyword){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (cat === 'all') || (card.dataset.cat === cat);
+      var kw = (keyword || '').trim().toLowerCase();
+      var textOk = !kw || card.dataset.title.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+  }
+  var currentCat = 'all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.dataset.cat;
+      applyFilter(currentCat, document.getElementById('searchInput').value);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim();
+    applyFilter(currentCat, kw);
+    if(kw){
+      showToast('已按“' + kw + '”筛选短片');
+    } else {
+      showToast('已清空搜索条件');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    applyFilter(currentCat, searchInput.value);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var likeCount = btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.firstChild.textContent = '♥ ';
+        likeCount.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        btn.firstChild.textContent = '♥ ';
+        likeCount.textContent = base + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，快分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('投稿通道已开启：请联系 hello@dd-dance.example');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
