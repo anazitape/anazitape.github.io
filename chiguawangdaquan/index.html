@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜网大全每日大赛_热门瓜源榜单_每日大赛吃瓜入口</title>
+<meta name="description" content="吃瓜网大全每日大赛聚合热门瓜源榜单与每日大赛赛况，提供清晰导航、实时话题筛选与热度排行，帮助用户快速了解每日大赛吃瓜看点。">
+<meta name="keywords" content="吃瓜网大全每日大赛,热门瓜源榜单,每日大赛吃瓜入口,吃瓜网导航">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="吃瓜网大全每日大赛_热门瓜源榜单_每日大赛吃瓜入口">
+<meta property="og:description" content="吃瓜网大全每日大赛聚合热门瓜源榜单与每日大赛赛况，提供清晰导航、实时话题筛选与热度排行。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#ff5a7a;
+  --brand-3:#12c2a0;
+  --ink:#1d2030;
+  --ink-2:#4a5066;
+  --line:#e3e6f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(37,40,80,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.2px}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.logo span.word{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#f0f0ff;color:var(--brand)}
+nav.main a.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;font-size:1.3rem;line-height:1;color:var(--ink);
+}
+@media (max-width:900px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0}
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.5rem 4vw 1rem;gap:.2rem}
+  nav.main a{padding:.75rem .9rem;font-size:1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(255,90,122,.22),transparent 70%),
+    radial-gradient(700px 380px at 8% 110%,rgba(18,194,160,.18),transparent 70%),
+    linear-gradient(160deg,#f2f0ff 0%,#ffffff 55%,#f7fbff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.8rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#ecebff;border:1px solid #dcd8ff;padding:.3rem .75rem;border-radius:999px;
+}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px rgba(18,194,160,.18)}
+h1{font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.25rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(91,61,245,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(91,61,245,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);background:#f8f7ff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.hero-stats small{color:var(--ink-2);font-size:.82rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;left:-12px;bottom:-18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .9rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;max-width:250px;
+}
+.float-card .ico{width:36px;height:36px;border-radius:10px;background:#eefbf7;color:var(--brand-3);display:grid;place-items:center;font-weight:800}
+.float-card b{display:block;font-size:.9rem}
+.float-card small{color:var(--ink-2);font-size:.76rem}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 3rem;gap:1.8rem}
+  .float-card{position:static;margin:.9rem auto 0;max-width:100%}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .35rem;font-weight:800}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.96rem;max-width:64ch}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:1.5px;color:var(--brand-2);text-transform:uppercase}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.75rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem .85rem;
+  border-radius:999px;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:min(230px,52vw);padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;color:var(--ink);background:#fbfbff;
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.search-box .count{font-size:.82rem;color:var(--ink-2);white-space:nowrap}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(37,40,80,.13);border-color:#d6d2ff}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(29,32,48,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .55rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.card .hot{
+  position:absolute;right:.6rem;top:.6rem;background:linear-gradient(135deg,var(--brand-2),#ff8a5c);
+  color:#fff;font-size:.72rem;padding:.2rem .55rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45;font-weight:800}
+.card-body p{margin:0;color:var(--ink-2);font-size:.88rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;color:#7b8199}
+.card-foot{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .65rem;font-size:.8rem;color:var(--ink-2);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f8f7ff}
+.act.liked{border-color:#ffd0d9;color:#e8365d;background:#fff2f5}
+.act.saved{border-color:#c9f2e6;color:#0d9e83;background:#effcf8}
+.card-foot .link{margin-left:auto;font-size:.82rem;font-weight:700;color:var(--brand)}
+.card-foot .link:hover{text-decoration:underline}
+.empty{display:none;text-align:center;color:var(--ink-2);padding:2.2rem 1rem;border:1px dashed var(--line);border-radius:14px;background:#fff}
+.empty.show{display:block}
+
+/* ranking */
+.rank-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:1.5rem}
+.rank-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.6rem .8rem;box-shadow:var(--shadow)}
+.rank-item{display:flex;gap:.85rem;align-items:flex-start;padding:.8rem .35rem;border-bottom:1px solid var(--line)}
+.rank-item:last-child{border-bottom:0}
+.rank-no{
+  flex:0 0 auto;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#f0efff;color:var(--brand);
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#12c2a0,#43d9bb);color:#fff}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#ff9a4d,#ffc46b);color:#fff}
+.rank-info h3{margin:0 0 .15rem;font-size:1rem;font-weight:700}
+.rank-info p{margin:0;font-size:.85rem;color:var(--ink-2)}
+.rank-bar{height:6px;border-radius:99px;background:#eef0f9;margin-top:.45rem;overflow:hidden}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:99px}
+.rank-item .score{margin-left:auto;font-weight:800;color:var(--brand-2);font-size:.9rem;white-space:nowrap}
+
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.side-card h3{margin:0 0 .7rem;font-size:1.05rem;font-weight:800}
+.side-card ul{margin:0;padding:0;list-style:none}
+.side-card li{padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.88rem;color:var(--ink-2)}
+.side-card li:last-child{border-bottom:0}
+.side-card li b{color:var(--brand)}
+.kv{display:flex;justify-content:space-between;gap:.6rem;font-size:.88rem;padding:.35rem 0;color:var(--ink-2)}
+.kv b{color:var(--ink)}
+@media (max-width:900px){.rank-grid{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;box-shadow:var(--shadow)}
+.step .n{font-size:1.6rem;font-weight:800;color:#e4e1ff;line-height:1}
+.step h3{margin:.4rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* article split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.4rem 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .8rem;font-size:.95rem}
+.tick{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.5rem}
+.tick li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.tick li::before{content:"✓";color:var(--brand-3);font-weight:800}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:step}
+.flow .item{
+  background:linear-gradient(180deg,#fff,#fafaff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;position:relative;box-shadow:var(--shadow);
+}
+.flow .item::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;right:.8rem;top:-14px;width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.85rem;box-shadow:0 6px 14px rgba(91,61,245,.3);
+}
+.flow .item h3{margin:.2rem 0 .35rem;font-size:.98rem}
+.flow .item p{margin:0;font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:.7rem}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q button{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;display:flex;
+  gap:.8rem;align-items:center;font-weight:700;font-size:.97rem;color:var(--ink);
+}
+.q button .plus{margin-left:auto;font-size:1.2rem;color:var(--brand);transition:.25s;flex:0 0 auto}
+.q.open button .plus{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.q.open .a{max-height:320px}
+.q .a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.9rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#4a2ee6 0%,#7b4dff 45%,#ff5a7a 110%);
+  color:#fff;border-radius:24px;padding:2.4rem;display:flex;flex-wrap:wrap;gap:1.5rem;
+  align-items:center;justify-content:space-between;box-shadow:0 20px 46px rgba(74,46,230,.28);
+}
+.cta h2{margin:.2rem 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{margin:0;opacity:.92;max-width:58ch;font-size:.95rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{transform:translateY(-2px)}
+
+/* footer */
+footer.site{background:#171a2b;color:#c6cbe0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.86rem;margin:0 0 .6rem;color:#a3aac6}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid #2a2f47;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8a91ad;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2030;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:.28s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,26,43,.55);display:none;place-items:center;z-index:180;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.9rem;margin:0 0 .9rem}
+.modal textarea,.modal input{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.9rem;margin-bottom:.8rem;
+}
+.modal .close{margin-left:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .9rem}
+
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="吃瓜网大全每日大赛 首页">
+      <span class="mark" aria-hidden="true">瓜</span>
+      <span class="word">吃瓜网大全每日大赛</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#races">每日大赛</a></li>
+        <li><a href="#ranking">热度榜单</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>每日更新 · 全天候同步赛况</span>
+        <h1>吃瓜网大全每日大赛，一站看清<em>热门瓜源与每日排行</em></h1>
+        <p class="lead">吃瓜网大全每日大赛把分散在各处的每日大赛赛况、话题热度和瓜源入口集中到一张清晰的导航地图里。无论你是想快速找到正在进行的每日大赛，还是想回看榜单变化，这里都提供结构化分类、实时筛选与热度排序，让每一次查看都省时省力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#races">查看今日大赛</a>
+          <a class="btn btn-ghost" href="#ranking">打开热度榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><small>收录瓜源站点</small></div>
+          <div><b>365</b><small>每日大赛场次</small></div>
+          <div><b>24h</b><small>榜单刷新频率</small></div>
+          <div><b>7×12</b><small>人工校对时段</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=70" alt="吃瓜网大全每日大赛页面展示多设备查看每日大赛榜单的场景" loading="lazy" width="1200" height="900">
+        <div class="float-card">
+          <span class="ico" aria-hidden="true">热</span>
+          <div>
+            <b>今日大赛热度 9,842</b>
+            <small>较昨日上涨 12.6%</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RACES / CARDS -->
+  <section id="races">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Daily Contests</div>
+          <h2>今日每日大赛赛道一览</h2>
+          <p>按主题分类展示正在进行的每日大赛，选中标签即可筛选；你也可以在搜索框输入关键词，页面会即时返回匹配的大赛项目与瓜源条目。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="大赛筛选与搜索">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="热点" type="button">热点赛道</button>
+          <button class="chip" data-cat="榜单" type="button">榜单赛</button>
+          <button class="chip" data-cat="互动" type="button">互动挑战</button>
+          <button class="chip" data-cat="口碑" type="button">口碑赛</button>
+        </div>
+        <div class="search-box">
+          <label class="visually-hidden" for="search" style="position:absolute;left:-9999px">搜索大赛</label>
+          <input id="search" type="search" placeholder="搜索大赛名称或关键词" autocomplete="off">
+          <span class="count" id="count" aria-live="polite">共 8 项</span>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cards">
+        <article class="card" data-cat="热点" data-name="每日大赛热点追踪赛 夜间档">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="每日大赛热点追踪赛夜间档的团队协作讨论场景" loading="lazy" width="800" height="500">
+            <span class="tag">热点赛道</span>
+            <span class="hot">热度 98</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛热点追踪赛 · 夜间档</h3>
+            <p>聚焦当晚汇总度最高的三条线索，参赛瓜源按传播效率与核实速度双维度计分，适合下班后快速浏览的轻量赛道。</p>
+            <div class="meta"><span>赛程 21:00–23:30</span><span>已开赛 42 场</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="326">赞 326</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#ranking">看排名 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="榜单" data-name="每日大赛综合榜单赛 周度总榜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="每日大赛综合榜单赛周度总榜的数据看板界面" loading="lazy" width="800" height="500">
+            <span class="tag">榜单赛</span>
+            <span class="hot">热度 94</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛综合榜单赛 · 周度总榜</h3>
+            <p>以七天累计热度为基准计算名次，收录各类瓜源条目并标注升降变化，是观察吃瓜网大全每日大赛整体风向的主榜单。</p>
+            <div class="meta"><span>周期 周一至周日</span><span>上榜 60 条</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="289">赞 289</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#ranking">看排名 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="互动" data-name="每日大赛互动挑战赛 观点辩论">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="每日大赛互动挑战赛观点辩论现场的观众举手发言" loading="lazy" width="800" height="500">
+            <span class="tag">互动挑战</span>
+            <span class="hot">热度 91</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛互动挑战赛 · 观点辩论</h3>
+            <p>围绕同一话题设置正反两方，按条理、依据与回复质量评分。互动挑战赛强调理性表达，评论区折叠展示便于逐条查看。</p>
+            <div class="meta"><span>赛程 20:00–22:00</span><span>参与 2,140 人</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="412">赞 412</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#guide">看玩法 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="口碑" data-name="每日大赛口碑评选赛 长线追踪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="每日大赛口碑评选赛长线追踪档的笔记本记录画面" loading="lazy" width="800" height="500">
+            <span class="tag">口碑赛</span>
+            <span class="hot">热度 87</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛口碑评选赛 · 长线追踪</h3>
+            <p>不看瞬时热度，只记录条目在十四天内的口碑变化曲线。适合想了解某条线索后续走向的用户，配合热度榜单对照阅读效果更好。</p>
+            <div class="meta"><span>周期 十四天</span><span>追踪 36 条</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="197">赞 197</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#ranking">看排名 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热点" data-name="每日大赛速报赛道 十五分钟快讯">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="每日大赛速报赛道十五分钟快讯的报道素材拼贴" loading="lazy" width="800" height="500">
+            <span class="tag">热点赛道</span>
+            <span class="hot">热度 85</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛速报赛道 · 十五分钟快讯</h3>
+            <p>以十五分钟为一个更新窗口，瓜源摘要以短句形式呈现，压缩阅读时间。吃瓜网大全每日大赛在首页为其保留独立入口。</p>
+            <div class="meta"><span>刷新 每 15 分钟</span><span>今日 76 条</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="358">赞 358</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#races">看列表 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="榜单" data-name="每日大赛新人榜 首次上榜赛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="每日大赛新人榜首次上榜赛的团队合影" loading="lazy" width="800" height="500">
+            <span class="tag">榜单赛</span>
+            <span class="hot">热度 80</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛新人榜 · 首次上榜赛</h3>
+            <p>专门展示首次进入榜单的新条目，帮助新瓜源在早期获得曝光。榜单赛采用晋级制，连续通关可进入综合榜单赛。</p>
+            <div class="meta"><span>晋级 连续 3 日</span><span>本周 24 条</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="163">赞 163</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#ranking">看排名 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="互动" data-name="每日大赛猜瓜挑战 线索竞猜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="每日大赛猜瓜挑战线索竞猜的推理与笔记场景" loading="lazy" width="800" height="500">
+            <span class="tag">互动挑战</span>
+            <span class="hot">热度 78</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛猜瓜挑战 · 线索竞猜</h3>
+            <p>每天放出三条线索，参与者提交最接近的答案并获得积分。互动挑战赛的谜题难度分层，新手场与进阶场可自由切换。</p>
+            <div class="meta"><span>开放 09:00–23:00</span><span>挑战 1,860 次</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="274">赞 274</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#guide">看玩法 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="口碑" data-name="每日大赛辟谣赛 信息核查">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="每日大赛辟谣赛信息核查的核对清单与资料" loading="lazy" width="800" height="500">
+            <span class="tag">口碑赛</span>
+            <span class="hot">热度 75</span>
+          </div>
+          <div class="card-body">
+            <h3>每日大赛辟谣赛 · 信息核查</h3>
+            <p>针对流传较广却存疑的条目开展核查，标注来源、时间与置信度。口碑赛鼓励补充依据，是吃瓜网大全每日大赛中最重实证的赛道。</p>
+            <div class="meta"><span>核查 每日 12 条</span><span>置信度分级</span></div>
+            <div class="card-foot">
+              <button class="act like" type="button" data-n="221">赞 221</button>
+              <button class="act save" type="button">收藏</button>
+              <a class="link" href="#faq">看说明 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">没有匹配到大奖相关条目，请尝试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Hot Ranking</div>
+          <h2>吃瓜网大全每日大赛热度榜单</h2>
+          <p>榜单依据近二十四小时的查看量、讨论量与核对完成度综合计算，每小时刷新一次。名次变化一目了然，方便你判断当前最值得关注的赛事与瓜源。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-list" id="ranklist">
+          <div class="rank-item">
+            <span class="rank-no">1</span>
+            <div class="rank-info">
+              <h3>夜间档热点追踪赛 · 第三轮</h3>
+              <p>三条线索同步推进，核实进度领先其他赛道。每日大赛热度榜首位，讨论量持续攀升。</p>
+              <div class="rank-bar"><i style="width:96%"></i></div>
+            </div>
+            <span class="score">9,842</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">2</span>
+            <div class="rank-info">
+              <h3>周度总榜 · 综合榜单赛</h3>
+              <p>七天累计热度稳居前列，多条条目在不同分类之间来回流转，是吃瓜网大全每日大赛的常青赛道。</p>
+              <div class="rank-bar"><i style="width:88%"></i></div>
+            </div>
+            <span class="score">8,976</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">3</span>
+            <div class="rank-info">
+              <h3>观点辩论 · 互动挑战赛</h3>
+              <p>正反双方回复质量评分差距缩小，观众投票成为关键变量，互动挑战赛近期人气第一。</p>
+              <div class="rank-bar"><i style="width:81%"></i></div>
+            </div>
+            <span class="score">8,214</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">4</span>
+            <div class="rank-info">
+              <h3>十五分钟快讯 · 速报赛道</h3>
+              <p>高密度更新带来稳定流量，短句摘要模式在移动端表现突出，刷新频率为全站最高。</p>
+              <div class="rank-bar"><i style="width:72%"></i></div>
+            </div>
+            <span class="score">7,530</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">5</span>
+            <div class="rank-info">
+              <h3>猜瓜挑战 · 线索竞猜</h3>
+              <p>连续三天的谜题难度控制得当，参与者平均答题时间缩短，口碑赛之外最受欢迎的小型挑战。</p>
+              <div class="rank-bar"><i style="width:66%"></i></div>
+            </div>
+            <span class="score">6,918</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">6</span>
+            <div class="rank-info">
+              <h3>信息核查 · 辟谣赛</h3>
+              <p>多条存疑条目在核查后得到澄清，置信度分级机制受到认可，长线口碑稳步提升。</p>
+              <div class="rank-bar"><i style="width:58%"></i></div>
+            </div>
+            <span class="score">6,104</span>
+          </div>
+        </div>
+        <aside>
+          <div class="side-card">
+            <h3>今日数据速览</h3>
+            <div class="kv"><span>新增大赛场次</span><b>18 场</b></div>
+            <div class="kv"><span>收录瓜源条目</span><b>1,246 条</b></div>
+            <div class="kv"><span>榜单刷新次数</span><b>24 次</b></div>
+            <div class="kv"><span>人工核验条目</span><b>186 条</b></div>
+            <div class="kv"><span>平均查看时长</span><b>3 分 42 秒</b></div>
+          </div>
+          <div class="side-card">
+            <h3>榜单更新时间线</h3>
+            <ul>
+              <li><b>00:30</b> 夜榜结算，生成次日基础分</li>
+              <li><b>06:00</b> 早间速报场次上线</li>
+              <li><b>12:00</b> 午间综合榜单首次刷新</li>
+              <li><b>18:00</b> 晚高峰热度加权开始</li>
+              <li><b>23:30</b> 当日大赛收官统计</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>热度权重说明</h3>
+            <ul>
+              <li>查看量占比 <b>40%</b></li>
+              <li>讨论互动 <b>30%</b></li>
+              <li>核验进度 <b>20%</b></li>
+              <li>口碑稳定度 <b>10%</b></li>
+            </ul>
+            <p style="margin:.7rem 0 0;font-size:.82rem;color:#7b8199">权重旨在平衡瞬时热度与信息质量，避免单一指标失真。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">How It Works</div>
+          <h2>如何高效使用吃瓜网大全每日大赛</h2>
+          <p>把查看流程拆成四个动作，你可以在一分钟内完成从找赛道到看排名的完整闭环。页面结构经过重新梳理，移动端与桌面端保持一致的操作逻辑。</p>
+        </div>
+      </div>
+
+      <div class="steps" style="margin-bottom:2rem">
+        <div class="step">
+          <div class="n">01</div>
+          <h3>先选赛道</h3>
+          <p>在每日大赛区域点选分类标签，热点、榜单、互动与口碑四类赛道各有侧重，适合不同时间段查看。</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h3>再用搜索</h3>
+          <p>输入你关心的线索关键词，页面即时过滤卡片，并同步更新右上角的结果计数，避免翻页寻找。</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h3>对照榜单</h3>
+          <p>卡片上的热度标记与下方榜单互为补充，榜单展示综合排名，卡片展示赛道颗粒度的细节。</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h3>标记收藏</h3>
+          <p>点击收藏即可留存卡片，点赞数会随你的操作即时变化，方便下次继续跟踪同一场每日大赛。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <div class="eyebrow">Reading Notes</div>
+          <h2>看懂每日大赛的三个细节</h2>
+          <p>每日大赛并非简单的热度比拼，它更接近一套公开的观察机制：每一场赛事都把线索、进度与讨论放在同一个画面里，让用户自行判断信息的可信程度。</p>
+          <p>第一个细节是时效。多数赛道以小时为刷新单位，热点追踪赛甚至以十五分钟为窗口，因此同一标签在不同时间段给出的结果可能完全不同。</p>
+          <p>第二个细节是证据。信息核查赛与口碑评选赛都会标注来源与置信度，吃瓜网大全每日大赛在呈现时保留这些标记，帮助读者区分记录与推测。</p>
+          <ul class="tick">
+            <li>关注卡片右上角的热度标记，判断当下讨论强度</li>
+            <li>同一条目在不同赛道的名次差异，往往反映信息阶段</li>
+            <li>使用收藏功能纵向对比，比单次刷新更可靠</li>
+            <li>阅读榜单权重说明，理解名次背后的计算方式</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1000&q=70" alt="吃瓜网大全每日大赛使用指南中分析线索与记录要点的桌面场景" loading="lazy" width="1000" height="700">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">Contest Flow</div>
+          <h2>每日大赛从入场到结算的完整流程</h2>
+          <p>了解流程有助于判断一条线索所处阶段，也便于在不同赛道之间横向比较。以下五个环节在多数赛事中通用。</p>
+        </div>
+      </div>
+      <div class="flow">
+        <div class="item">
+          <h3>线索登记</h3>
+          <p>瓜源条目进入系统后先完成基础登记，标注时间、来源与所属分类，形成赛道的起始记录。</p>
+        </div>
+        <div class="item">
+          <h3>赛道分配</h3>
+          <p>依据条目属性分配至热点、榜单、互动或口碑赛道，同一内容可同时参与多条赛线。</p>
+        </div>
+        <div class="item">
+          <h3>热度累积</h3>
+          <p>查看、收藏与讨论共同推动热度累积，系统每小时计算一次加权得分，形成实时名次。</p>
+        </div>
+        <div class="item">
+          <h3>交叉核验</h3>
+          <p>核验条目会进入核查队列，由人工与规则共同标注置信度，结果反馈至榜单权重。</p>
+        </div>
+        <div class="item">
+          <h3>当日结算</h3>
+          <p>二十三点三十分完成当日统计，生成榜单快照，次日基础分在此基础上重新起算。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>常见问题解答</h2>
+          <p>关于吃瓜网大全每日大赛的榜单机制、筛选方式与页面使用，以下是出现频率较高的问题。点击任意问题即可展开作答内容。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <div class="q">
+          <button type="button" aria-expanded="false">每日大赛的热度分数是怎么算出来的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="a"><p>热度分数由四项指标加权得到：查看量占四成，讨论互动占三成，核验进度占两成，口碑稳定度占一成。系统每小时计算一次，并在榜单中保留前一小时的名次用于对照，避免瞬时波动带来的误判。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">为什么同一条目在不同赛道里的名次不一样？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="a"><p>不同赛道的计分侧重点不同。热点赛道更看重传播效率，口碑赛道更看重长期稳定度，互动赛道则取决于参与深度。同一条目在不同阶段的指标表现不同，名次出现差异属于正常现象。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">页面上的筛选和搜索是实时的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="a"><p>是实时的。点击分类标签或输入关键词后，卡片区域会立即重新排列，右上角的计数也会同步更新。若没有匹配结果，页面会给出提示并建议更换关键词或切换分类。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">收藏和点赞的状态会保留吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="a"><p>在当前浏览会话中，点赞与收藏的状态会即时显示在按钮上，再次点击可以取消。点赞数值会随操作增减，收藏按钮会切换为已收藏样式，便于你在多张卡片之间快速识别重点。</p></div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">如何了解某个赛道的历史变化？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="a"><p>建议结合榜单时间线与卡片热度标记一起看。榜单时间线列出全天的关键刷新节点，卡片则保留各赛道的当前状态，两者对照可以还原名次的起伏过程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:1rem">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <div class="eyebrow" style="color:#ffd7e0">Start Now</div>
+          <h2>收藏本页，每天第一时间掌握每日大赛动向</h2>
+          <p>把吃瓜网大全每日大赛放入浏览器书签，晚间时段打开即可查看最新赛道、热度榜单与核验进度，无需重复搜索入口。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyLink" type="button">复制页面链接</button>
+          <button class="btn btn-ghost" id="submitEntry" type="button">提交线索入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>吃瓜网大全每日大赛</h4>
+        <p>聚合每日大赛赛况与热门瓜源榜单导航，以结构化分类与实时筛选，帮助用户高效查看每日大赛的赛道、名次与变化趋势。</p>
+        <p>页面内容随赛事节奏持续更新，榜单每小时刷新，人工核验按固定时段进行。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#home">首页概览</a></li>
+          <li><a href="#races">每日大赛</a></li>
+          <li><a href="#ranking">热度榜单</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门赛道</h4>
+        <ul>
+          <li><a href="#races">热点追踪赛</a></li>
+          <li><a href="#races">综合榜单赛</a></li>
+          <li><a href="#races">观点辩论赛</a></li>
+          <li><a href="#races">猜瓜挑战</a></li>
+          <li><a href="#races">信息核查赛</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li>榜单权重与刷新规则</li>
+          <li>线索登记与核验流程</li>
+          <li>搜索结果与筛选方式</li>
+          <li>移动端访问适配</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 吃瓜网大全每日大赛 · 品牌官方网站</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交线索入口</h3>
+    <p>填写你希望出现在每日大赛中的线索说明，提交后我们会安排核验并视情况分配至对应赛道。</p>
+    <label for="entryTitle" style="font-size:.86rem;font-weight:700">线索标题</label>
+    <input id="entryTitle" type="text" placeholder="例如：某赛道的补充说明">
+    <label for="entryDesc" style="font-size:.86rem;font-weight:700">线索描述</label>
+    <textarea id="entryDesc" rows="4" placeholder="请描述线索来源、时间与要点"></textarea>
+    <div style="display:flex;gap:.6rem;justify-content:flex-end">
+      <button class="close" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"吃瓜网大全每日大赛",
+  "url":"https://example.com/",
+  "description":"吃瓜网大全每日大赛聚合热门瓜源榜单与每日大赛赛况，提供清晰导航、实时话题筛选与热度排行。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"吃瓜网大全每日大赛",
+  "url":"https://example.com/",
+  "logo":"https://example.com/logo.png",
+  "description":"每日大赛赛况与热门瓜源榜单导航平台",
+  "foundingDate":"2020-05-01",
+  "areaServed":"CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=900){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var sections=['home','races','ranking','guide','faq'];
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function setActive(){
+    var pos=window.scrollY+140,cur='home';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos) cur=id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* filter + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var search=document.getElementById('search');
+  var countEl=document.getElementById('count');
+  var empty=document.getElementById('empty');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(kw===''||name.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    countEl.textContent='共 '+shown+' 项';
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  applyFilter();
+
+  /* like + save */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-n'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      var n=liked?base+1:base;
+      btn.textContent=(liked?'已赞 ':'赞 ')+n;
+      if(liked) showToast('已点赞，热度数值 +1');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，便于下次查看':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.q').forEach(function(q){
+    var btn=q.querySelector('button');
+    btn.addEventListener('click',function(){
+      var open=q.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var link=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=link;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制到剪贴板');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* modal */
+  var mask=document.getElementById('modalMask');
+  var openBtn=document.getElementById('submitEntry');
+  var closeBtn=document.getElementById('modalClose');
+  var submitBtn=document.getElementById('modalSubmit');
+  openBtn.addEventListener('click',function(){mask.classList.add('show');document.getElementById('entryTitle').focus();});
+  closeBtn.addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask) mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show')) mask.classList.remove('show');});
+  submitBtn.addEventListener('click',function(){
+    var t=document.getElementById('entryTitle').value.trim();
+    var d=document.getElementById('entryDesc').value.trim();
+    if(!t||!d){showToast('请先填写线索标题与描述');return;}
+    mask.classList.remove('show');
+    document.getElementById('entryTitle').value='';
+    document.getElementById('entryDesc').value='';
+    showToast('线索已提交，感谢参与每日大赛');
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
